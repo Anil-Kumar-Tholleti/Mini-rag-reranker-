@@ -2,8 +2,6 @@
 
 A production-ready Retrieval-Augmented Generation (RAG) system with PDF ingestion, baseline vector search, and hybrid reranking capabilities. Built for the Python Developer Technical Assessment.
 
-## 🎯 Assessment Requirements Met
-
 ✅ **PDF Ingestion**: Extracts text from 20+ industrial safety PDFs and stores in SQLite  
 ✅ **Vector Search**: FAISS-based semantic search using all-MiniLM-L6-v2  
 ✅ **Hybrid Reranker**: Combines vector similarity (60%) with BM25 keyword matching (40%)  
