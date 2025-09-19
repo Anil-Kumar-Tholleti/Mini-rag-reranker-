@@ -1,0 +1,48 @@
+{
+  "easy": [
+    {
+      "question": "What are the basic safety protocols for industrial robots?",
+      "expected_keywords": ["robot", "safety", "protocol", "ISO 10218", "risk assessment"],
+      "difficulty": "easy"
+    },
+    {
+      "question": "What is machine guarding and why is it important?",
+      "expected_keywords": ["machine guarding", "protection", "hazard", "employee", "safety"],
+      "difficulty": "easy"
+    },
+    {
+      "question": "What are the main types of safety systems in industrial machinery?",
+      "expected_keywords": ["safety system", "functional safety", "EN ISO 13849", "IEC 61508"],
+      "difficulty": "easy"
+    }
+  ],
+  "medium": [
+    {
+      "question": "What are the key differences between EN 954-1 and IEC 61508 safety standards?",
+      "expected_keywords": ["EN 954-1", "IEC 61508", "safety standard", "difference", "comparison"],
+      "difficulty": "medium"
+    },
+    {
+      "question": "How do you perform a risk assessment for industrial machinery?",
+      "expected_keywords": ["risk assessment", "hazard", "risk reduction", "ISO 12100", "procedure"],
+      "difficulty": "medium"
+    },
+    {
+      "question": "What are the requirements for safety-related control systems according to EN ISO 13849-1?",
+      "expected_keywords": ["EN ISO 13849-1", "control system", "safety", "requirement", "performance level"],
+      "difficulty": "medium"
+    }
+  ],
+  "hard": [
+    {
+      "question": "Explain the relationship between SIL (Safety Integrity Level) and PL (Performance Level) in functional safety standards.",
+      "expected_keywords": ["SIL", "Performance Level", "PL", "functional safety", "IEC 61508", "EN ISO 13849"],
+      "difficulty": "hard"
+    },
+    {
+      "question": "What are the specific requirements for collaborative robot safety according to ISO 10218-2?",
+      "expected_keywords": ["collaborative robot", "ISO 10218-2", "cobot", "collaborative workspace", "safety requirement"],
+      "difficulty": "hard"
+    }
+  ]
+}
